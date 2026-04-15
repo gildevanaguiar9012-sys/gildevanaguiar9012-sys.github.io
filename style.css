@@ -1,0 +1,156 @@
+/* ===================== VARIÁVEIS ===================== */
+:root {
+    --primary-color: #2563eb;
+    --dark-color: #0f172a;
+    --light-bg: #f1f5f9;
+    --white: #ffffff;
+}
+
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================== BASE ===================== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: var(--light-bg);
+    color: var(--dark-color);
+}
+
+/* ===================== HEADER ===================== */
+header {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+/* ===================== NAV ===================== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row; 
+    list-style: none;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #0056b3;
+}
+
+/* ===================== SEÇÕES ===================== */
+section {
+    padding: 40px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: var(--dark-color);
+}
+
+/* ===================== SOBRE ===================== */
+#sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#sobre img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid var(--white);
+}
+
+/* ===================== PROJETOS ===================== */
+#projetos {
+    margin-top: -10px;
+}
+
+.projetos-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.card-projetos {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    flex: 1 1 300px;
+    max-width: 300px;
+}
+
+/* ===================== RODAPÉ ===================== */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--dark-color);
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+/* ===================== RESPONSIVO ===================== */
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    nav ul {
+        margin-top: 15px;
+        gap: 15px;
+    }
+
+    .card-projetos {
+        flex-basis: 100%;
+    }
+}
+
+/* ===================== BOTÃO CLARO/ESCURO ============== */
+#btn-tema {
+    padding: 10px 18px;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+body.dark-theme {
+    --light-bg:var(--dark-color)
+    --dark-color:var(--light-bg)
+    --white: #1e293b;
+    --primary-color:#3b882f6;
+}
